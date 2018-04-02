@@ -1,4 +1,4 @@
-# Friend of MySQL
+# Friend of MySQL 1.0.1 V
 Friend of MySQL is a simple php framework, which allows you to synchronize in an organized and formatted way the queries to the MySQL data base.
 
 This Framework was developed for the applications and web platform in MVC, that is, model, view, controller.
