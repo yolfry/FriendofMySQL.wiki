@@ -1,4 +1,4 @@
-# Friend of MySQL 1.0.1 V
+# Friend of MySQL 1.0.2 V
 
 ![](https://raw.githubusercontent.com/yolfry/FriendofMySQL/master/FriendofMySQL/documentation/share.document/friendofMySQL.text.png)
 
@@ -43,6 +43,15 @@ These variables are to configure the server.
 `$CONFIG['db']['user'] = "root"; /*username of the server*/ `
 
 `$CONFIG['db']['pass'] = ""; /*server password*/ `
+
+
+### To configure the connection type:
+
+At FriendofMySQL/config/connection_type.php 
+
+This variable is to configure the connection type. 
+
+`$CONFIG['connection']['type'] = "MySQLi_Object"; /*Connection type: (MySQLi_Object),(MySQLi_Procedural),(PDO)*/ `
 
 
 ## How to use? FriendofMySQL on your website
